@@ -5,12 +5,12 @@
 
 ---
 
-## 📌 Proje Hakkında
+##  Proje Hakkında
 
 TravelApp, React Navigation kullanılarak oluşturulmuş basit bir seyahat uygulamasıdır.  
 Uygulamada Stack Navigator ve Bottom Tab Navigator birlikte kullanılmıştır.
 
-## 📱 Özellikler
+##  Özellikler
 
 - **Explore** sekmesi altında şehirler listelenir.  
 - Her şehir için **Details** ekranına gidilir.  
@@ -23,7 +23,7 @@ Uygulamada Stack Navigator ve Bottom Tab Navigator birlikte kullanılmıştır.
 
 ---
 
-## 🚀 Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 Terminalde proje klasörüne girin:
 
